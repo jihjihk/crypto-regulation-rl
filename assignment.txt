@@ -1,0 +1,18 @@
+WBTC-USD
+
+Use RL (TD and DQN) to model how a rational investor holding crypto will optimally respond to:
+
+steady-state
+a rapid decline in crypto price. 
+a rapid rise in crypto price
+Note, This item will count as a bi-weekly problem set.
+
+3) train your model on hourly data for your chosen crypto available in Module "Data for Assignment 2". Note that you can also use the data on gold and silver futures and futures on the US stock market. (=f.csv file endings). You can also use major cryptos for portfolio diversification or as a reference price. 
+
+4) Backtest your findings on historical data.
+
+5) Write a report that includes all the relevant tables.
+
+6) Outline how you expect the market to respond to the RL-driven investor behavior modeled above.
+
+Things to consider: correlations with other assets and cryptos, correlations during market stress (increasing? decreasing?), do hours of the day matter? 
